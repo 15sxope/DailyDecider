@@ -1,0 +1,38 @@
+name: daily_decider
+description: "A 3-in-1 utility mobile application called The Daily Decider."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0-200.1.beta
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    backgroundColor: "#F9EFE8"
+    themeColor: "#0A0630"
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#0A0630"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
