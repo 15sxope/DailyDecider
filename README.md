@@ -30,11 +30,14 @@ flutter run --dart-define-from-file=config.json
 ```
 
 ## Vercel Deployment
+The app is served at `https://sxopelabs.com.ng/decider/`, so it is built with `--base-href /decider/`.
+Note: the weather key is compiled into the web app and is visible to anyone who opens it, so use a free-tier key and restrict it in the OpenWeatherMap dashboard.
+
 To deploy this project to Vercel:
 1. Set an environment variable in Vercel: `WEATHER_API_KEY`.
 2. Override the **Build Command** in Vercel settings:
    ```bash
-   flutter build web --release --dart-define=WEATHER_API_KEY=$WEATHER_API_KEY
+   flutter build web --release --no-web-resources-cdn --base-href /decider/ --dart-define=WEATHER_API_KEY=$WEATHER_API_KEY
    ```
 
 ---
