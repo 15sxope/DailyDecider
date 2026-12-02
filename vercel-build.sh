@@ -12,7 +12,9 @@ export PATH="$PATH:`pwd`/flutter/bin"
 flutter doctor
 
 # 4. Build the project
-flutter build web --release --dart-define=WEATHER_API_KEY=$WEATHER_API_KEY
+# Served at https://sxopelabs.com.ng/decider/ (the Sxope Labs website proxies /decider/* to this
+# project with the prefix removed), so it is built with --base-href /decider/.
+flutter build web --release --no-web-resources-cdn --base-href /decider/ --dart-define=WEATHER_API_KEY=$WEATHER_API_KEY
 
 # 5. Move build files to root for Vercel to see them
 mkdir -p public
